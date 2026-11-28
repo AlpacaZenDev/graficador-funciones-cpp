@@ -132,3 +132,10 @@ Integra los borradores aprobados de borradores/ en main.cpp respetando el orden 
 6. **Permisos:** si Agy pide autorización para escribir archivos, concédela solo dentro de `proyecto/`.
 
 Como no pude confirmar cómo maneja Agy los permisos ni la lectura de archivos en tu versión, haz una prueba corta con A1 antes de lanzar las dos terminales en paralelo.
+
+
+---
+### Prompt de integración (Gemini):
+```PlainText
+Integra los borradores aprobados de borradores/ en main.cpp respetando el orden de secciones S1 a S6 de PLAN.md (seccion 4). No cambies la logica de ningun borrador; solo ordena, elimina includes duplicados y verifica la sintaxis con "g++ -std=c++17 -Wall -Wextra -fsyntax-only main.cpp". Reporta cualquier conflicto sin resolverlo por tu cuenta.
+```
